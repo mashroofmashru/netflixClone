@@ -3,12 +3,14 @@ import NavBar from './Components/NavBar/NavBar'
 import Banner from './Components/Banner/Banner'
 import RowPost from './Components/RowPost/RowPost'
 import './App.css'
+import { action, originals } from './Components/Constants/constants'
 function App() {
   return (
     <div>
       <NavBar/>
       <Banner/>
-      <RowPost/>
+      <RowPost title='originals' url={originals}/>
+      <RowPost title='action' isSmall url={action}/>
     </div>
 
   );
