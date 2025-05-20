@@ -6,7 +6,6 @@
 
 .posters{
     display: flex;
-    padding: 20px;
     overflow-x: scroll;
     overflow-y:hidden ;
 }
@@ -19,11 +18,51 @@
 .poster{
     max-height: 250px;
     margin-right: 10px;
+    transition:transform 0.3s ease;
 
 }
-
+.smallPoster:hover,.poster:hover{
+    transform: scale(1.2);
+}
 .smallPoster{
     max-height: 80px;
     margin-right: 10px;
 
+}
+.poster-container {
+  position: relative;
+  display: inline-block;
+}
+
+.poster, .smallPoster {
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.poster-container:hover .poster,
+.poster-container:hover .smallPoster,
+.poster-container:hover .poster-overlay{
+  transform: scale(1.05);
+}
+
+.poster-overlay {
+    h4{
+        margin: 10px;
+    }
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  background: linear-gradient(to top, rgb(0, 0, 0), transparent);
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  transition: transform 0.3s ease;
+}
+
+.poster-container:hover .poster-overlay {
+  opacity: 1;
 }

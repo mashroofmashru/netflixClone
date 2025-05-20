@@ -13,6 +13,7 @@
 }
 
 .title{
+    max-width: 500px;
     font-size: 3rem;
     font-weight: 800;
     padding-bottom: 0.3rem;
